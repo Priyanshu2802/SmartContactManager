@@ -1,0 +1,11 @@
+<div th:fragment="parent(content)">
+<h1>Thsi is parent fragment</h1>
+<!-- <h1>Value of x is <span th:text="${x}"></h1>
+<h1>Value of y is <span th:text="${y}"></h1> -->
+    <div th:replace="${content}"></div>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, nostrum.</p>
+</div>
+
+<div th:fragment="test(content)">
+    <div th:replace="${content}"></div>
+</div>

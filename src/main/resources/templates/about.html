@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Page</title>
+  </head>
+  <body>
+    <h1>This is about page</h1>
+    <!--Using fragment-->
+    <!-- <div th:insert="~{base :: parent}"> -->
+    <div th:replace="${isLogin}?~{base::parent(~{::#isLogin})}:~{base::test(~{::#test})}">
+      <section id="isLogin">
+        <h1>This is Login div</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, facere maxime! Corporis ipsa quibusdam atque nesciunt assumenda iusto eius deleniti?</p>
+      </section>
+      <section id="test">
+        <h1>This is Test div</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, facere maxime! Corporis ipsa quibusdam atque nesciunt assumenda iusto eius deleniti?</p>
+      </section>
+    </div>
+  </body>
+</html>
